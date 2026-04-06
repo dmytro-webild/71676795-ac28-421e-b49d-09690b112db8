@@ -90,7 +90,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/close-up-confident-corporate-woman-professional-entrepreneur-smiling-cross-arms-chest-smil_1258-124564.jpg",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/open-blank-notebook-with-eyeglasses-diary-pencil-earphone-keyboard-white-desk_23-2148061519.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/open-blank-notebook-with-eyeglasses-diary-pencil-earphone-keyboard-white-desk_23-2148061519.jpg?_wi=1"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/hiker-looking-compass_23-2148107074.jpg",
@@ -125,32 +125,32 @@ export default function LandingPage() {
         {
           title: "Visa Processing",
           description: "Residency, employment, and visit visas handled accurately.",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg?_wi=1",
         },
         {
           title: "Emirates ID Services",
           description: "New applications, renewals, and tracking services.",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg?_wi=2",
         },
         {
           title: "Document Clearing",
           description: "Professional PRO services for all government transactions.",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg?_wi=3",
         },
         {
           title: "Typing Services",
           description: "High-accuracy typing for all official forms.",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg?_wi=4",
         },
         {
           title: "Business Setup",
           description: "License applications and company documentation support.",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg?_wi=5",
         },
         {
           title: "Insurance & Medical",
           description: "Medical fitness and health insurance documentation.",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg?_wi=6",
         },
       ]}
       title="Our Professional Services"
@@ -212,7 +212,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Why Choose Reza Typing?"
       description="We take the complexity out of government documentation with personalized attention and local expertise."
-      imageSrc="http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/minimalist-white-floor-lamp_23-2148238529.jpg?_wi=7"
       mediaAnimation="slide-up"
       bulletPoints={[
         {
@@ -261,7 +261,7 @@ export default function LandingPage() {
         placeholder: "Tell us how we can help...",
         required: true,
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/open-blank-notebook-with-eyeglasses-diary-pencil-earphone-keyboard-white-desk_23-2148061519.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/open-blank-notebook-with-eyeglasses-diary-pencil-earphone-keyboard-white-desk_23-2148061519.jpg?_wi=2"
     />
   </div>
 
